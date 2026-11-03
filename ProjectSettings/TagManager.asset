@@ -3,7 +3,11 @@
 --- !u!78 &1
 TagManager:
   serializedVersion: 2
-  tags: []
+  tags:
+  - Lane_F
+  - Lane_G
+  - Lane_H
+  - Lane_J
   layers:
   - Default
   - TransparentFX

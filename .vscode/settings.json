@@ -51,5 +51,5 @@
         "temp/": true,
         "Temp/": true
     },
-    "dotnet.defaultSolution": "3DTemplate_2022Unity_Default.sln"
+    "dotnet.defaultSolution": "Rhythm-Game-TimeLine.sln"
 }
